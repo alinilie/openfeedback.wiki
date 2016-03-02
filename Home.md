@@ -1,3 +1,3 @@
 Welcome to the openfeedback wiki!
 ###Tutorials
-[How to create dev envirnment](https://github.com/alinilie/openfeedback/wiki/How-to-create-dev-environment)
+[How to create dev environment](https://github.com/alinilie/openfeedback/wiki/How-to-create-dev-environment)
